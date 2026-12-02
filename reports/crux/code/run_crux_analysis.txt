@@ -1,0 +1,4 @@
+python scripts/crux/crux_analyze_enterprise.py --origin "https://your-domain.com"
+
+# Opcional (si quieres key file o output custom):
+python scripts/crux/crux_analyze_enterprise.py --origin "https://your-domain.com" --key-file "scripts\crux\crux_key.txt" --output-dir "reports\crux"
